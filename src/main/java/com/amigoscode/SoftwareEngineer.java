@@ -1,8 +1,16 @@
 package com.amigoscode;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
 import java.util.Objects;
 
+
+//this annotates the class
+@Entity
 public class SoftwareEngineer {
+//after adding @Id the properties become columns in db
+    @Id
     private Integer id;
     private String name;
     private String techStack;
