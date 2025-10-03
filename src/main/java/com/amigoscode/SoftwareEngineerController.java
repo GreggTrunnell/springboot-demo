@@ -10,19 +10,15 @@ import java.util.List;
 @RequestMapping("software-engineers")
 public class SoftwareEngineerController {
 
+    private final SoftwareEngineerService softwareEngineerService;
+
+    public SoftwareEngineerController(SoftwareEngineerService softwareEngineerService) {
+        this.softwareEngineerService = softwareEngineerService;
+    }
+
     @GetMapping
     public List<SoftwareEngineer> getEngineers() {
-       return List.of(
-               new SoftwareEngineer(
-                       1,
-                       "james",
-                       "react, js, spring"
-               ),
-               new SoftwareEngineer(
-                       2,
-                       "Gregg",
-                       "nothing, node, spring"
-               )
-       );
+       return softwareEngineerService.getAllSoftwareEngineers();
+
     }
 }
