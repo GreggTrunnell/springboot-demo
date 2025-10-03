@@ -4,3 +4,11 @@ GET http://localhost:8080
 ###
 GET http://localhost:8080/software-engineers
 
+###
+POST http://localhost:8080/software-engineers
+Content-Type: application/json
+
+{
+  "name": "James",
+  "techStack": "react, tennis"
+}
