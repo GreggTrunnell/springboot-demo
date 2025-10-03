@@ -16,4 +16,11 @@ public class SoftwareEngineerService {
     public List<SoftwareEngineer> getAllSoftwareEngineers() {
         return softwareEngineerRepository.findAll();
     }
+
+    public SoftwareEngineer getSoftwareEngineersById(Integer id) {
+        return softwareEngineerRepository.findById(id)
+                .orElseThrow(()-> new IllegalStateException(
+                        id + " not found!"
+                ));
+    }
 }

@@ -5,10 +5,13 @@ GET http://localhost:8080
 GET http://localhost:8080/software-engineers
 
 ###
+GET http://localhost:8080/software-engineers/1
+
+###
 POST http://localhost:8080/software-engineers
 Content-Type: application/json
 
 {
   "name": "James",
-  "techStack": "react, tennis"
+  "techStack": "react, java"
 }

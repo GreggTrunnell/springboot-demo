@@ -22,10 +22,10 @@ public class SoftwareEngineerController {
     }
 
     @GetMapping("{id}")
-    public List<SoftwareEngineer> getEngineersById(
+    public SoftwareEngineer getEngineersById(
             @PathVariable Integer id
     ) {
-        return softwareEngineerService.getAllSoftwareEngineers();
+        return softwareEngineerService.getSoftwareEngineersById(id);
     }
 
     @PostMapping
